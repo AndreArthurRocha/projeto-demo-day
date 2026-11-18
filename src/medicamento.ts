@@ -1,0 +1,3 @@
+class Medicamento extends Droga {
+
+}

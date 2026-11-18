@@ -1,0 +1,3 @@
+class Soro extends Droga {
+    
+}

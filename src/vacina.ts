@@ -1,0 +1,5 @@
+class Vacina extends Droga {
+
+    
+
+}
