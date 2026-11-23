@@ -8,7 +8,7 @@ class Posto {
     private cidade: string;
     private telefone: string;
     private horario_funcionamento: string;
-    private vinculos: Vinculo_Medico[] = [];    
+    private medicos: Medico[] = [];
 
     constructor(id_posto: number, nome: string, endereco: string, numero: number, bairro: string, cidade: string, telefone: string, horario_funcionamento: string){
 
