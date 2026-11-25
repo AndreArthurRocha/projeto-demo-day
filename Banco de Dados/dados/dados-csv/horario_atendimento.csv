@@ -1,0 +1,6 @@
+id_horario,idVINCULO_MEDICO,dia_semana,hora_inicio,hora_fim
+1,1,Segunda,08:00:00,12:00:00
+2,2,Terca,08:00:00,12:00:00
+3,3,Quarta,13:00:00,17:00:00
+4,4,Quinta,08:00:00,12:00:00
+5,5,Sexta,14:00:00,18:00:00

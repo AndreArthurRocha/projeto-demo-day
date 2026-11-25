@@ -1,0 +1,11 @@
+idDROGA,doenca_alvo,numero_de_doses,faixa_etaria,via_aplicacao
+1,Febre Amarela,1,A partir de 9 meses,Subcutanea
+2,Hepatite B,3,Todas as idades,Intramuscular
+3,Influenza,1,A partir de 6 meses,Intramuscular
+4,Tetano,3,Todas as idades,Intramuscular
+5,Difteria,3,Infantil e adulto,Intramuscular
+6,Sarampo,2,12 meses a 59 anos,Subcutanea
+7,Rubeola,2,12 meses a 59 anos,Subcutanea
+8,Caxumba,2,12 meses a 59 anos,Subcutanea
+9,Poliomielite,3,2 meses a 4 anos,Intramuscular
+10,HPV,1,9 a 14 anos,Intramuscular

@@ -1,0 +1,7 @@
+id_historico,idESTOQUE,tipo_movimentacao,quantidade,data_movimentacao,descricao
+1,1,ENTRADA,150,2026-11-01 08:00:00,Remessa mensal
+2,1,SAIDA,30,2026-11-10 11:15:00,Dispensacao ambulatorial
+3,2,ENTRADA,100,2026-11-02 09:00:00,Remessa mensal
+4,4,ENTRADA,120,2026-11-03 08:30:00,Reposicao de estoque
+5,7,ENTRADA,160,2026-11-04 10:00:00,Remessa mensal
+6,7,SAIDA,20,2026-11-15 16:00:00,Atendimento de urgencia

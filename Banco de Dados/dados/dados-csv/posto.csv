@@ -1,0 +1,4 @@
+id_posto,idENDERECO,nome,numero,bairro,cidade,horario_funcionamento
+1,1,UBS Centro Saude,101,Centro,Aracaju,07:00-19:00
+2,2,UBS Jardins Familia,202,Jardins,Aracaju,08:00-18:00
+3,3,UBS Atalaia Litoral,303,Atalaia,Aracaju,07:00-20:00

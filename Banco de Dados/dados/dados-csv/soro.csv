@@ -1,0 +1,6 @@
+idDROGA,tipo_soro,indicacao,via_aplicacao
+1,Antibotulinico,Botulismo,Intravenosa
+2,Antirrabico,Exposicao a raiva grave,Intramuscular
+3,Antitetanico,Prevencao/tratamento de tetano,Intramuscular
+4,Antiofidico Botropico,Picada de jararaca,Intravenosa
+5,Antidifterico,Difteria,Intravenosa

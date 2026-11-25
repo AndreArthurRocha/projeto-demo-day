@@ -1,0 +1,4 @@
+id_endereco,cep,uf,cidade,logradouro,bairro,complemento
+1,49010120,SE,Aracaju,Rua Propria,101,Centro
+2,49020240,SE,Aracaju,Av. Beira Mar,202,Jardins
+3,49030360,SE,Aracaju,Rua Estancia,303,Atalaia

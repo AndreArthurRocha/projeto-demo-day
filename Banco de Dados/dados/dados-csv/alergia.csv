@@ -1,0 +1,6 @@
+id_alergia,nome,tipo,gravidade,descricao
+1,Penicilina,Medicamento,Alta,Reacao cutanea e risco anafilatico
+2,Dipirona,Medicamento,Moderada,Urticaria leve
+3,Amendoim,Alimentar,Alta,Edema labial e falta de ar
+4,Poeira Domestica,Ambiental,Leve,Rinite alergica sazonal
+5,Latex,Contato,Moderada,Dermatite de contato
