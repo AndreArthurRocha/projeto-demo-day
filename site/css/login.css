@@ -3,6 +3,11 @@ body{
 	margin: 0px;
 	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 	background: #c7ebff;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	 min-height: 100vh;
 }
 
 
@@ -24,18 +29,27 @@ ol{
 }
 
 
+#logo{
+
+
+	margin-bottom: 20px;
+
+}
+
 
 #areaLogin{
 
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
 	width: 500px;
 	background: #87d0fa;
 	border-radius: 10px;
 	padding: 50px;
-	color: white;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	justify-content: center;
+	color: #082957;
+	border-bottom: solid 50px #071357 ;
+	
 	
 	
 
@@ -44,11 +58,9 @@ ol{
 
  #login{
 
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	flex-direction: column;
+	
 	width: 250px;
+
 
 }
 
@@ -56,8 +68,8 @@ ol{
 	
 	display: flex;
 	flex-direction: column;
-	justify-content: center;
-	align-items: center;
+	
+	align-items: left;
 	
 }
 
@@ -67,7 +79,7 @@ ol{
 	
 	display: flex;
 	flex-direction: row;
-	justify-content: center;
+	justify-content: left;
 	align-items: center;
 	
 }
@@ -125,56 +137,6 @@ ol{
 
 }
 
-#cadastroBox{
-
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	margin-top: 100px;
-
-
-
-}
-
-
-
-
-
-
-#cadastro{
-
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	width: 400px;
-	background: #0f62d6;
-	padding: 20px;
-	border-radius: 10px;
-	color: white;
-}
-
-
-#cadastro input{
-
-	margin-bottom: 40px;
-	padding: 10px;
-	border-radius: 10px;
-	border: none;
-
-
-}
-
-
-#cadastro select{
-
-	margin-bottom: 40px;
-	padding: 10px;
-	border-radius: 10px;
-	border: none;
-
-
-}
 
 #cadastro button{
 
@@ -194,8 +156,6 @@ ol{
 }
 
 
-
-
 #cadastro button:hover{
 
 
@@ -205,52 +165,4 @@ ol{
 
 
 }
-
-
-
-#Alergias li{
-
-
-	margin: 0px;
-	padding: 0px;
-}
-
-fieldset{
-
-
-	border: solid 2px white;
-	border-radius: 10px;
-	padding: 10px;
-
-}
-
-
-#nome{
-
-
-	padding: 10px;
-
-}
-
-
-#nomeOutraAlergia{
-
-
-	margin-left: 20px;
-}
-
-
-#botaoCadastro{
-
-
-
-	display: flex;
-	flex-direction: row;
-	justify-content: center;
-	
-
-
-
-}
-
 

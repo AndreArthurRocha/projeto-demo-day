@@ -1,10 +1,11 @@
 body{
 
 	margin: 0px;
-	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-	font-size: ;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;	
 	background: #c7ebff;
+	min-height: 100vh;
 }
+
 
 
 
@@ -14,16 +15,21 @@ label{
 
 }
 
-#checkboxOpcaos{
-	
-	
+
+#logo{
+
+  scale: 0.75;
+
 }
+
 
 
 .Alergias{
 
 	
 
+	
+	
 
 }
 
@@ -70,16 +76,18 @@ label{
 	flex-direction: column;
 	justify-content: center;
 	width: 400px;
-	background: #0f62d6;
+	/*background: #0f62d6;*/
+	background: #87d0fa;
 	padding: 20px;
 	border-radius: 10px;
-	color: white;
+	color: #082957;
+	border-bottom: solid 40px #082957;
 }
 
 
 #cadastro input{
 
-	margin-bottom: 40px;
+	margin-bottom:20px;
 	padding: 10px;
 	border-radius: 10px;
 	border: none;
@@ -107,9 +115,10 @@ label{
 	border-radius: 5px;
 	border: none;
 	padding: 10px;
-	background:  white;
-	color: #0f62d6;
+	background:  #0f62d6;
+	color: white;
 	width: 400px;
+	height: 60px;
 
 
 }
@@ -128,13 +137,6 @@ label{
 }
 
 
-
-#Alergias li{
-
-
-	margin: 0px;
-	padding: 0px;
-}
 
 fieldset{
 
@@ -158,8 +160,17 @@ fieldset{
 
 
 	margin-left: 20px;
+	
+	
+
 }
 
+
+
+input[type="checkbox"] {
+
+
+}
 
 #botaoCadastro{
 
@@ -173,3 +184,5 @@ fieldset{
 
 
 }
+
+
