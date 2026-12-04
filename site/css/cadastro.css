@@ -1,0 +1,175 @@
+body{
+
+	margin: 0px;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	font-size: ;
+	background: #c7ebff;
+}
+
+
+
+label{
+
+	margin-bottom: 10px;
+
+}
+
+#checkboxOpcaos{
+	
+	
+}
+
+
+.Alergias{
+
+	
+
+
+}
+
+#cadastro button{
+
+	margin: 10px 0px;
+	border-radius: 5px;
+	border: none;
+	padding: 10px;
+	background: #0f62d6;
+	color: white;
+	width: 250px;
+
+}
+
+#login button:hover{
+
+	background: #071357;
+	color: white;
+	
+	
+
+}
+
+
+#cadastroBox{
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	margin-top: 50px;
+
+
+
+}
+
+
+
+
+#cadastro{
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	width: 400px;
+	background: #0f62d6;
+	padding: 20px;
+	border-radius: 10px;
+	color: white;
+}
+
+
+#cadastro input{
+
+	margin-bottom: 40px;
+	padding: 10px;
+	border-radius: 10px;
+	border: none;
+
+
+}
+
+
+#cadastro select{
+
+	margin-bottom: 40px;
+	padding: 10px;
+	border-radius: 10px;
+	border: none;
+
+
+}
+
+#cadastro button{
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 20px 0px;
+	border-radius: 5px;
+	border: none;
+	padding: 10px;
+	background:  white;
+	color: #0f62d6;
+	width: 400px;
+
+
+}
+
+
+
+
+#cadastro button:hover{
+
+
+	background: #082957;
+	color: white;
+	
+
+
+}
+
+
+
+#Alergias li{
+
+
+	margin: 0px;
+	padding: 0px;
+}
+
+fieldset{
+
+	
+	border: solid 2px white;
+	border-radius: 10px;
+	padding: 10px;
+
+}
+
+
+#nome{
+
+
+	padding: 10px;
+
+}
+
+
+#nomeOutraAlergia{
+
+
+	margin-left: 20px;
+}
+
+
+#botaoCadastro{
+
+
+
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	
+
+
+
+}
