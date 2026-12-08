@@ -9,10 +9,8 @@ const banco = createClient(supabaseUrl,supabaseKey);
 console.log(banco);
 
 
-const formularioUsuario=document.querySelectorAll("#nome, #cpf");
+const formularioUsuario=document.querySelectorAll("#nome, #cpf","#Sexo","#dataNascimento");
 const cadastrar=document.querySelector("#cadastrar")
-
-
 
 
 
@@ -36,5 +34,9 @@ cadastrar.addEventListener("click", async function(){
     }
 
 });
+
+
+// Verificar cadastro
+
 
 

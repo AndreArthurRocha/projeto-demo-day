@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+	<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet"  href="css/posto.css">
+	<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+	<script src="../src/posto.js" defer></script>
+	<title>Busca por posto</title>
+
+</head>
+
+<body>
+	
+	<form id="BuscaPosto">
+	<h3>Selecione o Posto</h3>	
+		
+		<select id="selecionarPosto">
+			
+			<option value="nada">selecione o posto</option>
+			
+
+		</select>
+
+		<button type="submit" id="pesquisarPosto"> <img src="img/search-icon.svg" alt="botaopesquisa" id="iconPesquisa"> </button>
+
+	</form>
+
+	<div id="tabelaResultado">
+
+		<table>
+				<tr>
+					<th>Medicamentos<th>	
+					<th>Quantidade</th>	
+
+				</tr>
+				<tr>
+					<td>Coragem</td>
+					<td>0</td>
+
+				</tr>
+
+				<tr>
+					<td>Coragem</td>
+					<td>0</td>
+
+				</tr>
+
+		</table>
+		
+	</div>
+
+
+</body>
+
+
+</html>

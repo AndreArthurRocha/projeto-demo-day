@@ -1,0 +1,131 @@
+body{
+
+	margin: 0px;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	background: #c7ebff;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+}
+
+
+label{
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+
+}
+
+#BuscaPosto{
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 20px;
+	border-radius: 10px;
+	width: 360px;
+	background: #87d0fa;
+
+}
+
+
+
+#selecionarPosto{
+
+
+	margin-bottom: 20px;
+	padding: 10px;
+	border-radius: 10px;
+	border: none;
+
+}
+
+
+
+#pesquisarPosto img{
+
+
+	scale: 0.05;
+
+}
+
+
+
+#pesquisarPosto {
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	height: 50px;
+	width: 50px;
+	border: none;
+	background:#082957 ;
+	border-radius: 10px;
+	width: 100%;
+
+}
+
+
+
+
+#pesquisarPosto:hover{
+
+
+
+	background:#0f62d6; ;
+
+}
+h3{
+
+	text-align: center;
+	font-size: 32px;
+}
+
+
+
+#tabelaResultado{
+
+
+
+	width: 400px;
+}
+
+table{
+
+	margin-top: 10px;
+	width: 100%;
+	border-radius: 10px;
+	background:#0f62d6 ;
+	border-collapse: collapse;
+
+
+}
+
+
+
+tr{
+
+	width: 100%;
+	border-collapse: collapse;
+}
+
+th{
+
+
+	color: white;
+	font-size: 18px;
+	border-bottom: solid;
+}
+
+td{
+
+	
+	text-align: center;
+	background: white;
+	padding-bottom: 5px;
+	
+}
