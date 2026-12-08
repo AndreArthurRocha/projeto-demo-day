@@ -7,9 +7,8 @@ body{
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
-	min-height: 100vh;
+	
 }
-
 
 label{
 
@@ -18,6 +17,95 @@ label{
 	justify-content: center;
 
 }
+
+
+header{
+
+
+	width: 100%;
+	background: #0f62d6;
+	color: white;
+	height: 100px;
+
+
+}
+
+
+#menuHorizontal{
+
+
+
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	margin: 0px 100px;
+	height: 100%;
+	font-size: 20px;
+}
+
+
+/*#menuHorizontal img{
+
+
+	scale: 0.05;
+
+}*/
+
+#home{
+
+
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+	align-items: center;
+}
+
+
+#menuHorizontal a{
+
+	text-decoration: none;
+	color: white;
+	display: block;
+}
+
+
+a img{
+
+	height: 40px;
+
+}
+
+
+#menu{
+
+
+	margin-left: auto;
+	list-style: none;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 64px;
+}
+
+
+#menu li{
+
+}
+
+
+
+form{
+
+	margin-top: 100px;
+	
+
+}
+
+
+
+
+
 
 #BuscaPosto{
 
@@ -30,7 +118,6 @@ label{
 	background: #87d0fa;
 
 }
-
 
 
 #selecionarPosto{
@@ -51,8 +138,6 @@ label{
 	scale: 0.05;
 
 }
-
-
 
 #pesquisarPosto {
 
@@ -128,4 +213,62 @@ td{
 	background: white;
 	padding-bottom: 5px;
 	
+}
+
+button{
+
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	padding:20px;
+	border: none;
+	border-radius: 10px;
+	background:white ;
+	color: #0f62d6;
+	font-size:16px;
+}
+
+
+button:hover{
+
+
+	color:#0f62d6 ;
+	background: yellow;
+}
+
+
+
+@media (max-width:800px){
+
+
+
+#menu{
+
+
+	margin-left: auto;
+	list-style: none;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 16px;
+}
+
+
+
+#BuscaPosto{
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 20px;
+	border-radius: 10px;
+	width: 280px;
+	background: #87d0fa;
+
+}
+
+
+
+
+
+
+
 }
