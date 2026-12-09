@@ -1,69 +1,94 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Buscar medicamentos | Saúde Pública</title>
-    <link rel="stylesheet" href="css/global.css">
-    <link rel="stylesheet" href="css/medicamentos.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscar medicamentos | Saúde Pública</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/medicamentos.css">
 </head>
 <body>
-    <!-- Topo e menu: copie igual nas outras páginas -->
-    <header class="topo">
-        <a class="topo__logo" href=index.html">Saúde Pública</a>
-        <nav aria-label="Menu principal">
-            <ul class="menu">
-                <li><a href="postos.html">Postos</a></li>
-                <li><a href="medicamentos.html" aria-current="page">Medicamentos</a></li>
-                <li><a href="agendar.html">Agendar consulta</a></li>
-                <li><a href="carteira.html">Carteira de vacinação</a></li>
-                <li><a href="login.html">Entrar</a></li>
-            </ul>
-        </nav>
-    </header>
-    
-    <main class="conteudo">
-        <section class="busca" aria-labelledby="titulo-busca">
-            <h1 id="form-busca" class="busca__form" role="search"></h1>
-            <p>Descubra em quais postos o item está disponível.</p>
 
-            <form id="form-busca" class="busca__form" role="search">
-                <div class="campo">
-                    <label for="campo-termo">Nome ou princípio ativo</label>
-                    <input type="search" id="campo-termo" name="termo" placeholder="Ex.: dipirona, amoxicilina" autocomplete="off">
-                </div>
+  <header class="topo">
+    <a class="topo__logo" href="index.html">Saúde Pública</a>
+    <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="postos.html">Postos</a></li>
+        <li><a href="medicamentos.html" aria-current="page">Medicamentos</a></li>
+        <li><a href="agendar.html">Agendar consulta</a></li>
+        <li><a href="carteira.html">Carteira de vacinação</a></li>
+        <li><a href="login.html">Entrar</a></li>
+      </ul>
+    </nav>
+  </header>
 
-                <div class="campo">
-                    <label for="campo-tipo">Tipo</label>
-                    <select id="campo-tipo" name="tipo">
-                        <option value="">Todos</option>
-                        <option value="medicamento">Medicamento</option>
-                        <option value="vacina">Vacina</option>
-                         <option value="soro">Soro</option>
-                    </select>
-                </div>
+  <main class="conteudo">
 
-                <div class="campo campo--check">
-                    <input type="checkbox" id="campo-disponiveis" name="somente_disponiveis" checked>
-                    <label for="campo-disponiveis">Mostrar só os disponíveis</label>
-                </div>
+    <section class="busca" aria-labelledby="titulo-busca">
+      <h1 id="titulo-busca">Buscar medicamentos, vacinas e soros</h1>
+      <p>Descubra em quais postos o item está disponível.</p>
 
-                <div class="busca__acoes">
-                    <button type="submit" class="botao botao--principal">Buscar</button>
-                    <button type="reset" class="botao botao--secundario">Limpar</button>
-                </div>
-            </form>
-        </section>
+      <form id="form-busca" class="busca__form" role="search">
+        <div class="campo">
+          <label for="campo-termo">Nome, princípio ativo ou bairro</label>
+          <input type="search" id="campo-termo" name="termo"
+                 placeholder="Ex.: dipirona, febre amarela, Atalaia" autocomplete="off">
+        </div>
 
-        <section class="resultados" aria-labelledby="titulo-resultados">
-            <h2 id="titulo-resultados">Resultados</h2>
-            <p id="contador-resultados" aria-live="polite"></p>
+        <div class="campo">
+          <label for="campo-tipo">Buscar por</label>
+          <select id="campo-tipo" name="tipo">
+            <option value="">Todos os itens</option>
+            <option value="medicamento">Medicamento</option>
+            <option value="vacina">Vacina</option>
+            <option value="soro">Soro</option>
+            <option value="posto">Posto</option>
+          </select>
+        </div>
 
-            <p class="aviso">
-                As informações de estoque são indicativas e podem mudar até a sua chegada.
-                Leve documento com foto e, se o medicamento exigir, a receita.
-            </p>
-        </section>
-    </main>
+        <div class="campo campo--check">
+          <input type="checkbox" id="campo-disponiveis" name="somente_disponiveis" checked>
+          <label for="campo-disponiveis">Mostrar só os disponíveis</label>
+        </div>
+
+        <div class="busca__acoes">
+          <button type="submit" class="botao botao--principal">Buscar</button>
+          <button type="reset" class="botao botao--secundario">Limpar</button>
+        </div>
+      </form>
+    </section>
+
+    <p id="mensagem-status" role="status">Carregando medicamentos e postos...</p>
+
+    <section id="visao-lista" class="resultados" aria-labelledby="titulo-resultados">
+      <h2 id="titulo-resultados">Resultados</h2>
+      <p id="contador-resultados" aria-live="polite"></p>
+
+      <ul id="lista-resultados" class="lista-cartoes"></ul>
+
+      <p id="mensagem-vazia" class="mensagem-vazia" hidden>
+        Nada encontrado. Tente outro nome ou desmarque "Mostrar só os disponíveis".
+      </p>
+    </section>
+
+    <section id="visao-droga" class="visao" hidden>
+      <a class="botao botao--secundario" href="#lista">&larr; Voltar aos resultados</a>
+      <article id="detalhe-droga" class="detalhe"></article>
+    </section>
+
+    <section id="visao-posto" class="visao" hidden>
+      <a class="botao botao--secundario" href="#lista">&larr; Voltar aos resultados</a>
+      <article id="detalhe-posto" class="detalhe"></article>
+    </section>
+
+    <p class="aviso">
+      As informações de estoque são indicativas e podem mudar até a sua chegada.
+      Leve documento com foto e, se o medicamento exigir, a receita.
+    </p>
+  </main>
+
+  <footer class="rodape"></footer>
+  
+  <script type="module" src="js/medicamentos.js"></script>
 </body>
 </html>
