@@ -1,13 +1,13 @@
 :root {
   /* Cores principais */
-  --color-primary: #0f766e;
-  --color-secondary: #134e4a;
-  --color-accent: #ccfbf1;
-  --color-primary-hover: #115e59;
+  --color-primary: #0054e9;        /* botão "Entrar com Gov.br" */
+  --color-secondary: #16497f;      /* item ativo do menu / azul escuro do banner */
+  --color-accent: #e7f2fb;         /* fundo da barra lateral */
+  --color-primary-hover: #0043ba;  /* versão mais escura do primary */
 
   /* Cores de fundo */
-  --color-background: #f8fafc;
-  --color-surface: #ffffff;
+  --color-background: #f4f4f4;     /* fundo da página */
+  --color-surface: #ffffff;        /* cards e ícones brancos */
 
   /* Cores de texto */
   --color-text: #0f172a;
