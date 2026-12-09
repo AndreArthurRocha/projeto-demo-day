@@ -186,3 +186,10 @@ input[type="checkbox"] {
 }
 
 
+@media(maxwidth:800px){
+
+
+	width: 200px;
+
+
+}
