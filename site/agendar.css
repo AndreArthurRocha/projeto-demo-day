@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+    color: #263238;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: white;
+    padding: 20px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #e5e5e5;
+}
+
+header h2 {
+    color: #16836b;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #455a64;
+}
+
+/* CONTEÚDO */
+
+main {
+    width: 84%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+.introducao {
+    margin-bottom: 35px;
+}
+
+.introducao h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.introducao p {
+    color: #667781;
+    line-height: 1.6;
+}
+
+/* FORMULÁRIO */
+
+.container-agendamento {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.container-agendamento h2 {
+    margin-bottom: 30px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+.campo label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.campo select {
+    width: 100%;
+    padding: 14px;
+
+    border: 1px solid #d5dfe3;
+    border-radius: 7px;
+
+    background-color: white;
+    font-size: 15px;
+}
+
+.campo select:disabled {
+    background-color: #f0f2f3;
+    cursor: not-allowed;
+}
+
+/* BOTÃO */
+
+button {
+    width: 100%;
+    padding: 15px;
+
+    border: none;
+    border-radius: 7px;
+
+    background-color: #16836b;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #116b57;
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    main {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .container-agendamento {
+        padding: 22px;
+    }
+
+    .introducao h1 {
+        font-size: 26px;
+    }
+}

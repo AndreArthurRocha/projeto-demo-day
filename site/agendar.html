@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Agendamento de Consultas</title>
+
+    <link rel="stylesheet" href="agendar.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Saúde+</h2>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="postos.html">Postos</a>
+            <a href="agendar.html">Agendar consulta</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="introducao">
+            <h1>Agendamento de consultas</h1>
+
+            <p>
+                Encontre um posto de saúde e agende
+                seu atendimento.
+            </p>
+        </section>
+
+        <section class="container-agendamento">
+
+            <h2>Novo agendamento</h2>
+
+            <form>
+
+                <div class="campo">
+                    <label for="posto">Posto de saúde</label>
+
+                    <select id="posto">
+                        <option value="">Selecione um posto</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="atendimento">
+                        Tipo de atendimento
+                    </label>
+
+                    <select id="atendimento" disabled>
+                        <option value="">Selecione um atendimento</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="medico">Profissional</label>
+
+                    <select id="medico" disabled>
+                        <option value="">Selecione um profissional</option>
+                    </select>
+                </div>
+
+                <button type="button">
+                    Continuar
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
