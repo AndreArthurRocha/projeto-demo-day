@@ -1,0 +1,14 @@
+/* Configurações fundamentais */
+@import url("./variables.css");
+@import url("./reset.css");
+@import url("./global.css");
+
+/* Componentes reutilizáveis */
+@import url("./components/buttons.css");
+@import url("./components/cards.css");
+@import url("./components/footer.css");
+@import url("./components/forms.css");
+@import url("./components/header.css");
+
+/* Páginas */
+@import url(pages/index.css);

@@ -1,0 +1,7 @@
+.footer {
+  background-color: var(--color-secondary);
+  color: var(--color-text-inverse);
+  padding-block: var(--space-md);
+  text-align: center;
+  font-size: var(--font-size-sm);
+}

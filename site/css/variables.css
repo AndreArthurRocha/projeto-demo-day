@@ -1,0 +1,63 @@
+:root {
+  /* Cores principais */
+  --color-primary: #0f766e;
+  --color-secondary: #134e4a;
+  --color-accent: #ccfbf1;
+  --color-primary-hover: #115e59;
+
+  /* Cores de fundo */
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+
+  /* Cores de texto */
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-inverse: #ffffff;
+
+  /* Bordas */
+  --color-border: #cbd5e1;
+
+  /* Disponibilidade */
+  --color-success: #166534;
+  --color-success-bg: #dcfce7;
+
+  --color-warning: #92400e;
+  --color-warning-bg: #fef3c7;
+
+  --color-error: #991b1b;
+  --color-error-bg: #fee2e2;
+
+  --color-neutral: #475569;
+  --color-neutral-bg: #f1f5f9;
+
+  /* Tipografia */
+  --font-family: "Inter", sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --font-size-3xl: 3rem;
+
+  /* Espaçamentos */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+
+  /* Bordas */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+
+  /* Sombras */
+  --shadow-sm: 0 2px 8px #00000015;
+
+  /* Layout */
+  --container-width: 1200px;
+
+  /* Transições */
+  --transition: 200ms ease;
+}

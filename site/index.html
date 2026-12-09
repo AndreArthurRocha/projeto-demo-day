@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/main.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <title>Serviços de Saúde | Jovem Tech</title>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header-content">
+
+      <a href="./index.html" class="logo">
+        <i data-lucide="heart-pulse" aria-hidden="true"></i>
+        Saúde Fácil
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+
+      <nav id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li>
+            <a href="./index.html" aria-current="page">
+              Início
+            </a>
+          </li>
+          <li>
+            <a href="#servicos">Serviços</a>
+          </li>
+          <li>
+            <a href="./login.html" class="btn btn-primary">
+              Entrar
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Seção de apresentação -->
+    <section class="hero">
+      <div class="container hero-content">
+
+        <p class="hero-label">
+          Saúde pública mais acessível
+        </p>
+
+        <h1>Sua saúde, mais perto de você.</h1>
+
+        <p class="hero-description">
+          Consulte a disponibilidade de medicamentos,
+          vacinas e profissionais nas unidades de saúde.
+        </p>
+
+        <form class="search-form" role="search">
+
+          <i data-lucide="map-pin" aria-hidden="true"></i>
+
+          <input type="search" name="unidade" aria-label="Pesquisar unidade de saúde" placeholder="Encontre uma unidade de saúde" required>
+
+          <button type="submit" aria-label="Pesquisar">
+            <i data-lucide="search" aria-hidden="true"></i>
+          </button>
+
+        </form>
+
+      </div>
+    </section>
+
+    <!-- Seção de serviços -->
+    <section class="services container" id="servicos">
+
+      <h2>O que você precisa hoje?</h2>
+
+      <div class="services-grid">
+
+        <article class="card">
+          <div class="card-icon">
+            <i data-lucide="syringe" aria-hidden="true"></i>
+          </div>
+
+          <h3>Vacinas</h3>
+
+          <p>Consulte a disponibilidade de vacinas.</p>
+
+          <a href="./postos.html" class="card-link" aria-label="Consultar vacinas">
+            Consultar
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">
+            <i data-lucide="pill" aria-hidden="true"></i>
+          </div>
+
+          <h3>Medicamentos</h3>
+
+          <p>Encontre os medicamentos que precisa.</p>
+
+          <a href="./medicamentos.html" class="card-link" aria-label="Consultar medicamentos">
+            Consultar
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">
+            <i data-lucide="stethoscope" aria-hidden="true"></i>
+          </div>
+
+          <h3>Médicos</h3>
+
+          <p>Consulte os profissionais disponíveis.</p>
+
+          <a href="./postos.html" class="card-link" aria-label="Consultar médicos">
+            Consultar
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+      </div>
+
+      <a href="./postos.html" class="health-banner">
+
+        <i data-lucide="hospital" aria-hidden="true"></i>
+
+        <div>
+          <h3>Encontre seu posto de saúde</h3>
+          <p>Consulte endereços e horários de atendimento.</p>
+        </div>
+
+        <i data-lucide="arrow-right" aria-hidden="true"></i>
+
+      </a>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Desenvolvido pela equipe Jovem Tech — 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+  <script src="./js/components/header.js"></script>
+
+</body>
+
+</html>
