@@ -4,12 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/cadastro.css">
+    <link rel="stylesheet" href="./css/main.css">
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
     <script src="../src/Usuario.js" defer></script>
     <title>Cadastro</title>
 </head>
 <body>
     
+     <header class="header">
+    <div class="container header-content">
+
+      <a href="./index.html" class="logo">
+        <i data-lucide="heart-pulse" aria-hidden="true"></i>
+        Saúde Fácil
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+
+      <nav id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li>
+            <a href="./index.html" aria-current="page">
+              Início
+            </a>
+          </li>
+          <li>
+            <a href="#servicos">Serviços</a>
+          </li>
+          <li>
+            <a href="./login.html" class="btn btn-primary">
+              Entrar
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+
     <div id="cadastroBox">
     <form id="cadastro">
             <!-- <h2>CADASTRO</h2> -->
@@ -91,8 +128,18 @@
     
     </div>
     
-    
 
+    
+  <footer class="footer">
+    <div class="container">
+      <p>Desenvolvido pela equipe Jovem Tech — 2026</p>
+    </div>
+  </footer>
+
+    
+  <script>
+    lucide.createIcons();
+  </script>
     
 </body>
 </html>
