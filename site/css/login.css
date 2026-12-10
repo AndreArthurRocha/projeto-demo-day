@@ -1,13 +1,10 @@
 body{
 
-	margin: 0px;
-	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	
+	align-content: center;		
 	background: #c7ebff;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	 min-height: 100vh;
+	min-height: 100vh;
+	font-size: var(--font-size-base);
 }
 
 
@@ -29,7 +26,7 @@ ol{
 }
 
 
-#logo{
+#logoCadastro{
 
 
 	margin-bottom: 20px;
@@ -37,18 +34,37 @@ ol{
 }
 
 
+
+main{
+
+
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+
+}
+
+
+
+
 #areaLogin{
 
 
 	display: flex;
 	flex-direction: column;
+	justify-content: center;
 	align-items: center;
+	margin: 100px 0px;
 	width: 500px;
-	background: #87d0fa;
+	/*background: #87d0fa;*/
+	background: var(--color-secondary);
 	border-radius: 10px;
 	padding: 50px;
-	color: #082957;
-	border-bottom: solid 50px #071357 ;
+	color: var(--color-text-inverse);
+	/*border-bottom: solid 50px #071357;*/
+
 	
 	
 	
@@ -68,7 +84,6 @@ ol{
 	
 	display: flex;
 	flex-direction: column;
-	
 	align-items: left;
 	
 }
@@ -81,25 +96,35 @@ ol{
 	flex-direction: row;
 	justify-content: left;
 	align-items: center;
+	margin-top: 5px;
 	
 }
 
-#email{
 
-	margin: 10px 0px;
+
+#checkbox label{
+
+
+		margin-left: 10px;
+
+}
+
+#cpf{
+
+	
 	border-radius: 5px;
 	border: none;
 	padding: 10px;
-	width: 230px;
+	width: 100%;
 }
 
 #senha{
 
-	margin: 10px 0px;
+	
 	border-radius: 5px;
 	border: none;
 	padding: 10px;
-	width: 230px;
+	width: 100%;
 
 }
 
@@ -115,7 +140,7 @@ ol{
 	
 
 }
-
+/*
 #cadastro button{
 
 	margin: 10px 0px;
@@ -126,11 +151,11 @@ ol{
 	color: white;
 	width: 250px;
 
-}
+}*/
 
 #login button:hover{
 
-	background: #071357;
+	background: var(--color-primary-hover);
 	color: white;
 	
 	
@@ -143,7 +168,7 @@ ol{
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-	margin: 20px 0px;
+	
 	border-radius: 5px;
 	border: none;
 	padding: 10px;
@@ -159,7 +184,7 @@ ol{
 #cadastro button:hover{
 
 
-	background: #082957;
+	background: var(--color-primary-hover);
 	color: white;
 	
 
