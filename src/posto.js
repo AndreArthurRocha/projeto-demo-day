@@ -40,10 +40,14 @@ const supabaseKey = "sb_publishable_JPvbPIGBYm3Tu7Jcx-P6uA_rsEAnpHa";
 const banco = createClient(supabaseUrl, supabaseKey);
 
 const selecionar = document.querySelector("#selecionarPosto");
+const buscarPosto= document.querySelector("#pesquisarPosto")
+
+
+
 
 async function carregarListaPosto() {
 
-    const { data, error } = await banco
+    const { data ,error  } = await banco
         .from("posto")
         .select("id_posto, nome");
 
@@ -65,5 +69,21 @@ async function carregarListaPosto() {
 
 
 }
+
+
+buscarPosto.addEventListener("click", async function(){
+
+
+        const{data}= await banco
+        
+        .from("estoque")
+        .select("iddroga , droga(nome)")
+        .eq("idposto" , selecionar.value)
+
+        console.log(data[0].droga.nome);
+});
+
+
+
 
 carregarListaPosto();
