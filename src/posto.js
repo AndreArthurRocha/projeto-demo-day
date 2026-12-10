@@ -63,6 +63,7 @@ async function carregarListaPosto() {
 
     });
 
+
 }
 
 carregarListaPosto();

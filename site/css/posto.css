@@ -1,12 +1,8 @@
 body{
 
-	margin: 0px;
-	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-	background: #c7ebff;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
+	
+	
+	
 	
 }
 
@@ -19,92 +15,26 @@ label{
 }
 
 
-header{
-
-
-	width: 100%;
-	background: #0f62d6;
-	color: white;
-	height: 100px;
-
-
-}
-
-
-#menuHorizontal{
-
-
-
-	display: flex;
-	flex-direction: row;
-	justify-content: center;
-	align-items: center;
-	margin: 0px 100px;
-	height: 100%;
-	font-size: 20px;
-}
-
-
-/*#menuHorizontal img{
-
-
-	scale: 0.05;
-
-}*/
-
-#home{
-
-
-	display: flex;
-	flex-direction: row;
-	justify-content: start;
-	align-items: center;
-}
-
-
-#menuHorizontal a{
-
-	text-decoration: none;
-	color: white;
-	display: block;
-}
-
-
-a img{
-
-	height: 40px;
-
-}
-
-
-#menu{
-
-
-	margin-left: auto;
-	list-style: none;
-	display: flex;
-	flex-direction: row;
-	align-items: center;
-	gap: 64px;
-}
-
-
-#menu li{
-
-}
-
-
 
 form{
 
-	margin-top: 100px;
+	
+
 	
 
 }
 
+#caixaBusca{
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	flex: 1;
+	
 
 
-
+}
 
 
 #BuscaPosto{
@@ -115,7 +45,9 @@ form{
 	padding: 20px;
 	border-radius: 10px;
 	width: 360px;
-	background: #87d0fa;
+	background: var(--color-accent);
+	border: solid 2px var(--color-secondary);
+
 
 }
 
@@ -135,20 +67,22 @@ form{
 #pesquisarPosto img{
 
 
-	scale: 0.05;
+	height: 40px;
+	width: 40px;
 
 }
 
 #pesquisarPosto {
 
 	display: flex;
-	flex-direction: column;
+	flex-direction: row;
 	justify-content: center;
 	align-items: center;
 	height: 50px;
 	width: 50px;
 	border: none;
-	background:#082957 ;
+	color: var(--color-text-inverse);
+	background: var(--color-secondary) ;
 	border-radius: 10px;
 	width: 100%;
 
@@ -161,9 +95,11 @@ form{
 
 
 
-	background:#0f62d6; ;
+	background:var(--color-primary-hover); ;
 
 }
+
+
 h3{
 
 	text-align: center;
@@ -184,13 +120,11 @@ table{
 	margin-top: 10px;
 	width: 100%;
 	border-radius: 10px;
-	background:#0f62d6 ;
+	background:var(--color-secondary) ;
 	border-collapse: collapse;
 
 
 }
-
-
 
 tr{
 
@@ -204,6 +138,7 @@ th{
 	color: white;
 	font-size: 18px;
 	border-bottom: solid;
+
 }
 
 td{
@@ -212,12 +147,12 @@ td{
 	text-align: center;
 	background: white;
 	padding-bottom: 5px;
-	
+	border: solid 2px var(--color-accent);	
 }
 
 button{
 
-	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+		
 	padding:20px;
 	border: none;
 	border-radius: 10px;
@@ -230,45 +165,9 @@ button{
 button:hover{
 
 
-	color:#0f62d6 ;
-	background: yellow;
+	color:var(--color-text-inverse) ;
+	background: var(--color-primary-hover);
 }
 
 
 
-@media (max-width:800px){
-
-
-
-#menu{
-
-
-	margin-left: auto;
-	list-style: none;
-	display: flex;
-	flex-direction: row;
-	align-items: center;
-	gap: 16px;
-}
-
-
-
-#BuscaPosto{
-
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	padding: 20px;
-	border-radius: 10px;
-	width: 280px;
-	background: #87d0fa;
-
-}
-
-
-
-
-
-
-
-}
