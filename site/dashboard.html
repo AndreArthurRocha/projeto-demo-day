@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/components/sidebar.css">
+  <link rel="stylesheet" href="./css/components/tables.css">
+  <link rel="stylesheet" href="./css/pages/dashboard.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <title>Dashboard | Saúde Fácil</title>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header-content">
+
+      <a href="./index.html" class="logo">
+        <i data-lucide="heart-pulse" aria-hidden="true"></i>
+        Saúde Fácil
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+
+      <nav id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li>
+            <a href="./index.html">
+              Início
+            </a>
+          </li>
+          <li>
+            <a href="./index.html#servicos">Serviços</a>
+          </li>
+          <li>
+            <button type="button" id="btn-sair" class="btn btn-primary">
+              Sair
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <div class="dashboard-layout">
+    <aside class="sidebar" aria-label="Barra lateral do painel">
+      <div class="user-profile" id="perfil-usuario">
+        <p class="user-name" id="usuario-nome">Carregando...</p>
+        <p class="user-meta" id="usuario-detalhes"></p>
+      </div>
+
+      <nav aria-label="Menu do dashboard">
+        <p class="menu-section-title">MENU</p>
+        <ul class="menu-list">
+          <li class="menu-item active">
+            <a href="#consultas-agendadas" data-target="consultas-agendadas" aria-current="page">
+              <i data-lucide="calendar-days" class="icon" aria-hidden="true"></i>
+              <span>Consultas Agendadas</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="#carteira-vacinacao" data-target="carteira-vacinacao">
+              <i data-lucide="clipboard-check" class="icon" aria-hidden="true"></i>
+              <span>Carteira de Vacinação</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="#registro-alergias" data-target="registro-alergias">
+              <i data-lucide="triangle-alert" class="icon" aria-hidden="true"></i>
+              <span>Registro de Alergias</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="dashboard-content">
+      <p id="dashboard-status" class="status-message" role="status" aria-live="polite"></p>
+
+      <!-- 1. Consultas Agendadas -->
+      <section id="consultas-agendadas" class="tab-panel active" aria-labelledby="titulo-consultas">
+        <div class="panel-header">
+          <div>
+            <h1 id="titulo-consultas">Consultas Agendadas</h1>
+            <p class="tab-description">Acompanhe os seus próximos atendimentos, datas, profissionais e locais.</p>
+          </div>
+        </div>
+        <div id="lista-consultas" class="consultas-grid"></div>
+      </section>
+
+      <!-- 2. Carteira de Vacinação -->
+      <section id="carteira-vacinacao" class="tab-panel" aria-labelledby="titulo-vacinacao">
+        <div class="panel-header">
+          <div>
+            <h1 id="titulo-vacinacao">Carteira de Vacinação</h1>
+            <p class="tab-description">Consulte as vacinas aplicadas, doses, postos, profissionais e datas.</p>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table class="data-table" aria-label="Carteira de vacinação">
+            <thead>
+              <tr>
+                <th>Nome</th>
+                <th>Dose Aplicada</th>
+                <th>Posto</th>
+                <th>Médico</th>
+                <th>Data de Aplicação</th>
+                <th>Data da Próxima</th>
+              </tr>
+            </thead>
+            <tbody id="tabela-vacinas-corpo"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 3. Registro de Alergias -->
+      <section id="registro-alergias" class="tab-panel" aria-labelledby="titulo-alergias">
+        <div class="panel-header">
+          <div>
+            <h1 id="titulo-alergias">Registro de Alergias</h1>
+            <p class="tab-description">Consulte e adicione registros de alergias do seu perfil.</p>
+          </div>
+          <button type="button" id="btn-toggle-alergia" class="btn btn-primary" aria-expanded="false" aria-controls="form-alergia">
+            Nova alergia
+          </button>
+        </div>
+
+        <form id="form-alergia" class="alergia-form" hidden>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="alergia-nome">Nome</label>
+              <input type="text" id="alergia-nome" name="nome" placeholder="Ex.: Dipirona, Amendoim" required>
+            </div>
+
+            <div class="form-group">
+              <label for="alergia-tipo">Tipo</label>
+              <select id="alergia-tipo" name="tipo" required>
+                <option value="">Selecione...</option>
+                <option value="Medicamento">Medicamento</option>
+                <option value="Alimentar">Alimentar</option>
+                <option value="Ambiental">Ambiental</option>
+                <option value="Outro">Outro</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="alergia-gravidade">Gravidade</label>
+              <select id="alergia-gravidade" name="gravidade" required>
+                <option value="">Selecione...</option>
+                <option value="Leve">Leve</option>
+                <option value="Moderada">Moderada</option>
+                <option value="Grave">Grave</option>
+              </select>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="alergia-descricao">Descrição</label>
+              <textarea id="alergia-descricao" name="descricao" rows="2" placeholder="Descreva os sintomas ou observações importantes"></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="btn-salvar-alergia" class="btn btn-primary">Salvar alergia</button>
+            <button type="button" id="btn-cancelar-alergia" class="btn btn-secondary">Cancelar</button>
+          </div>
+          <p id="alergia-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="table-wrapper">
+          <table class="data-table" aria-label="Registro de alergias">
+            <thead>
+              <tr>
+                <th>Nome</th>
+                <th>Tipo</th>
+                <th>Gravidade</th>
+              </tr>
+            </thead>
+            <tbody id="tabela-alergias-corpo"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Desenvolvido pela equipe Jovem Tech — 2026</p>
+    </div>
+  </footer>
+
+  <script src="./js/components/header.js"></script>
+  <script src="./js/components/dashboard-conteudo.js"></script>
+
+</body>
+
+</html>
