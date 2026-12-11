@@ -3,6 +3,7 @@ import { supabase } from './supaBase.js';
 const selectPosto = document.getElementById('posto');
 const selectAtendimento = document.getElementById('atendimento');
 const selectMedico = document.getElementById('medico');
+const selectHorario = document.getElementById('hora');
 let profissionaisDisponiveis = [];
 
 async function carregarPostos() {
@@ -124,21 +125,25 @@ selectPosto.addEventListener('change', () => {
 
     const idPosto = selectPosto.value;
 
-    // Limpa o profissional anterior
+    // Reinicia os campos seguintes
+    selectAtendimento.innerHTML =
+        '<option value="">Selecione um atendimento</option>';
+
+    selectAtendimento.disabled = true;
+
     selectMedico.innerHTML =
         '<option value="">Selecione um profissional</option>';
 
     selectMedico.disabled = true;
 
+    selectHorario.innerHTML =
+        '<option value="">Selecione um horário de atendimento</option>';
+
+    selectHorario.disabled = true;
+
     profissionaisDisponiveis = [];
 
-    if (!idPosto) {
-        selectAtendimento.innerHTML =
-            '<option value="">Selecione um atendimento</option>';
-
-        selectAtendimento.disabled = true;
-        return;
-    }
+    if (!idPosto) return;
 
     carregarAtendimentos(idPosto);
 
@@ -242,60 +247,127 @@ selectAtendimento.addEventListener('change', () => {
     const idPosto = selectPosto.value;
     const idAtendimento = selectAtendimento.value;
 
-    // Verifica se as duas opções foram selecionadas
-    if (!idPosto || !idAtendimento) {
+    selectMedico.innerHTML =
+        '<option value="">Selecione um profissional</option>';
 
-        selectMedico.innerHTML =
-            '<option value="">Selecione um profissional</option>';
+    selectMedico.disabled = true;
 
-        selectMedico.disabled = true;
-        profissionaisDisponiveis = [];
+    selectHorario.innerHTML =
+        '<option value="">Selecione um horário de atendimento</option>';
 
-        return;
-    }
+    selectHorario.disabled = true;
+
+    if (!idAtendimento) return;
 
     carregarProfissionais(idPosto, idAtendimento);
 
 });
 
 
+selectMedico.addEventListener('change', async () => {
 
-selectMedico.addEventListener('change', () => {
+    // Se escolheu qualquer profissional, realiza o sorteio
+    if (selectMedico.value === 'qualquer') {
 
-    // Verifica se o usuário escolheu a opção de sorteio
-    if (selectMedico.value !== 'qualquer') {
-        return;
-    }
+        if (profissionaisDisponiveis.length === 0) {
+            return;
+        }
 
-    if (profissionaisDisponiveis.length === 0) {
-        return;
-    }
-
-    // Sorteia um índice da lista
-    const indiceSorteado = Math.floor(
-        Math.random() * profissionaisDisponiveis.length
-    );
-
-    // Recupera o profissional sorteado
-    const profissionalSorteado =
-        profissionaisDisponiveis[indiceSorteado];
-
-    // Encontra a opção correspondente no select
-    const opcaoSorteada = Array.from(selectMedico.options)
-        .find(opcao =>
-            opcao.value == profissionalSorteado.id_medico
+        const indiceSorteado = Math.floor(
+            Math.random() * profissionaisDisponiveis.length
         );
 
-    // Mostra que o profissional foi sorteado
-    opcaoSorteada.textContent =
-        profissionalSorteado.nome + ' (sorteado)';
+        const profissionalSorteado =
+            profissionaisDisponiveis[indiceSorteado];
 
-    // Define o ID real do médico como valor selecionado
-    selectMedico.value = profissionalSorteado.id_medico;
+        const opcaoSorteada = Array.from(selectMedico.options)
+            .find(opcao =>
+                opcao.value == profissionalSorteado.id_medico
+            );
 
-    console.log('Profissional sorteado:', profissionalSorteado);
+        opcaoSorteada.textContent =
+            profissionalSorteado.nome + ' (sorteado)';
+
+        selectMedico.value = profissionalSorteado.id_medico;
+
+        console.log('Profissional sorteado:', profissionalSorteado);
+    }
+
+    // Carrega os horários do profissional selecionado
+    const idPosto = selectPosto.value;
+    const idMedico = selectMedico.value;
+
+    await carregarHorarios(idPosto, idMedico);
 
 });
+
+async function carregarHorarios(idPosto, idMedico) {
+
+    // Reinicia o campo
+    selectHorario.innerHTML =
+        '<option value="">Selecione um horário de atendimento</option>';
+
+    selectHorario.disabled = true;
+
+    // 1. Busca o vínculo do médico com o posto
+    const { data: vinculos, error: erroVinculos } = await supabase
+        .from('vinculo_medico')
+        .select('id_vinculo')
+        .eq('idposto', idPosto)
+        .eq('idmedico', idMedico);
+
+    if (erroVinculos) {
+        console.error('Erro ao buscar vínculo:', erroVinculos);
+        return;
+    }
+
+    if (!vinculos || vinculos.length === 0) {
+        console.log('Vínculo médico-posto não encontrado.');
+        return;
+    }
+
+    // Extrai os IDs dos vínculos
+    const idsVinculos = vinculos.map(v => v.id_vinculo);
+
+    // 2. Busca os horários relacionados aos vínculos
+    const { data: horarios, error: erroHorarios } = await supabase
+        .from('horario_atendimento')
+        .select('id_horario, dia_semana, hora_inicio, hora_fim')
+        .in('idvinculo_medico', idsVinculos)
+        .order('dia_semana')
+        .order('hora_inicio');
+
+    if (erroHorarios) {
+        console.error('Erro ao buscar horários:', erroHorarios);
+        return;
+    }
+
+    console.log('Horários encontrados:', horarios);
+
+    if (!horarios || horarios.length === 0) {
+        console.log('Nenhum horário cadastrado para este profissional.');
+        return;
+    }
+
+    // 3. Adiciona os horários ao formulário
+    horarios.forEach(horario => {
+
+        const opcao = document.createElement('option');
+
+        opcao.value = horario.id_horario;
+
+        opcao.textContent =
+            `${horario.dia_semana} - ${horario.hora_inicio.slice(0, 5)} às ${horario.hora_fim.slice(0, 5)}`;
+
+        selectHorario.appendChild(opcao);
+
+    });
+
+    // 4. Libera o campo
+    selectHorario.disabled = false;
+}
+
+
 
 
 carregarPostos();
