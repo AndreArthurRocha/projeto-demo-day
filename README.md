@@ -1,6 +1,6 @@
 # Projeto Demo Day
 
-Projeto em desenvolvimento com foco na facilitação do acesso e na organização de informações relacionadas aos serviços de saúde para os pacientes. Nesta etapa, o trabalho está concentrado na modelagem e implementação do banco de dados.
+O projeto tem como objetivo facilitar o acesso dos pacientes aos serviços de saúde, permitindo consultar a disponibilidade de vacinas e medicamentos nos postos de saúde, além de simplificar o processo de agendamento de atendimentos. A proposta busca oferecer mais praticidade e acessibilidade, evitando deslocamentos desnecessários e tornando a busca por serviços de saúde mais simples e organizada.
 
 > **Status atual:** somente o banco de dados está implementado e funcionando. A aplicação, a interface e a integração entre o sistema e o banco de dados ainda não estão implementadas.
 
