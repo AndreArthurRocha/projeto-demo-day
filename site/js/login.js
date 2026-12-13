@@ -1,3 +1,4 @@
+
 const {createClient}= supabase;
 
 const supabaseUrl = "https://xcpbplrcmhvyiypvqsac.supabase.co"
@@ -14,14 +15,14 @@ const banco = createClient(supabaseUrl,supabaseKey);
 
 // const {data} = await banco
 
-// 		.from("usuario")
-// 		.select("cpf")
-// 		.eq("cpf",loginPaciente[0].value);
+//      .from("usuario")
+//      .select("cpf")
+//      .eq("cpf",loginPaciente[0].value);
 
 //  if (data.length >0){
 
 
-//  	console.log("Tem cadastro")
+//      console.log("Tem cadastro")
 
 
 //  }
@@ -29,7 +30,7 @@ const banco = createClient(supabaseUrl,supabaseKey);
 //  else{
 
 
-//  	console.log("Não tem cadastro")
+//      console.log("Não tem cadastro")
 
 //  }
 
@@ -58,14 +59,19 @@ const {data , error} = await banco
 if (data.length>0) {
 
     console.log("logou")
-
+    window.location.href = "dashboard.html";   
 }
 else{
 
 
     console.log("Dado incorreto")
+     alert("Dados incorretos")
 }
 
 
 
 });
+
+
+ 
+   

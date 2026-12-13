@@ -5,9 +5,12 @@
 <meta charset=utf-8>
 <meta name=viewport content="width=device-width, initial-scale=1">
 <title>Login</title>
-<link rel="stylesheet"  href="css/login.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/login.css">
 <link rel="stylesheet" href="./css/main.css">
-<script src="../src/login.js" defer></script>
+<script src="./js/login.js" defer></script>
 <script src="https://unpkg.com/lucide@latest"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
@@ -57,25 +60,28 @@
 
 	<div id="areaLogin">
 
-	<!-- <h2>Area de login</h2> -->
-	<img src="img/logo.png" alt="Logo VaAqui" id="logoCadastro">
+
+
+	<img src="img/Gemini_Generated_Image_do7ltqdo7ltqdo7l.jpeg">	
+	<h2>Login do paciente</h2>
 	
-	<form id="login" method="post" post>
+	
+	<form id="login" method="post">
 		
 		<div class="campos">
 		<label for="cpf">cpf</label>
-		<input type="text" id="cpf" name="cpf" maxlength="11"  placeholder="111.111.111-11"required>
+		<input type="text" id="cpf" name="cpf" maxlength="11" placeholder="111.111.111-11" autocomplete="username" aria-required="true" required>
 		</div>
 
 		<div class="campos">	
 		<label for="senha">Senha</label>
-		<input type="password" name="senha" id="senha" maxlength="8" required >
+		<input type="password" name="senha" id="senha" maxlength="8"  placeholder="********" autocomplete="current-password" aria-required="true" required>
 		</div>
 
 		<div id="checkbox">
 
 		<input type="checkbox" name="lembrarSenha" id="lembrarsenha">
-		<label for="Lembrar da senha">Lembre-me</label>
+		<label for="lembrarsenha">Lembre-me</label>
 
 		</div>
 
