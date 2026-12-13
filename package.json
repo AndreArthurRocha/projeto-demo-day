@@ -6,15 +6,21 @@
   "directories": {
     "doc": "docs"
   },
-  "scripts": {
-    "build": "tsc",
-    "start": "node dist/main.js"
-  },
+  "type": "module",
+"scripts": {
+  "dev": "vite",
+  "typecheck": "tsc"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
     "@types/node": "^26.6.6",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0"
   }
+  
 }
