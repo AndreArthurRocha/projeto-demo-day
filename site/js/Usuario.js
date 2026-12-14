@@ -36,6 +36,7 @@ cadastro.addEventListener("submit", async function(event) {
         alert("Cadastro não realizado!");
     } else {
         console.log("Cadastro realizado!");
+        /*Auth.entrar({ cpf: formularioUsuario[1].value, nome: formularioUsuario[0].value });*/
         window.location.href = "dashboard.html";
     }
 
