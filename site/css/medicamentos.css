@@ -256,7 +256,7 @@ a {
 /* Grade de cards (3 colunas como na imagem) */
 .lista-cartoes {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
   gap: var(--space-lg);
   margin: 0;
   padding: 0;
@@ -451,4 +451,11 @@ a {
 .item-link span:last-child {
   grid-column: 2; grid-row: 1 / span 2; align-self: center;
   font-weight: 700; color: var(--color-primary);
+}
+
+@media (max-width: 640px) {
+  .busca__form { grid-template-columns: 1fr; }
+  .topo { padding: var(--space-md); }
+  .conteudo { padding-inline: var(--space-md); }
+  .detalhe { padding: var(--space-lg); }
 }
