@@ -6,13 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Agendamento de Consultas</title>
-    <link rel="stylesheet" href="./css/main.css">
     <link rel="stylesheet" href="css/agendar.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
 
-    <header>
+    <!-- <header>
         <h2>Saúde+</h2>
 
         <nav>
@@ -20,7 +21,43 @@
             <a href="postos.html">Postos</a>
             <a href="agendar.html">Agendar consulta</a>
         </nav>
-    </header>
+    </header> -->
+
+
+     <header class="header">
+    <div class="container header-content">
+
+      <a href="./index.html" class="logo">
+        <i data-lucide="heart-pulse" aria-hidden="true"></i>
+          Aravita | Saúde Fácil 
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+
+      <nav id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li>
+            <a href="./index.html" aria-current="page">
+              Início
+            </a>
+          </li>
+          <li>
+            <a href="medicamentos.html">Serviços</a>
+          </li>
+          <li>
+            <a href="./login.html" class="btn btn-primary">
+              Entrar
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
 
     <main>
 
@@ -74,6 +111,20 @@
         </section>
 
     </main>
+
+
+
+
+  <footer class="footer">
+    <div class="container">
+      <p>Desenvolvido pela equipe Jovem Tech — 2026</p>
+    </div>
+  </footer>
+
+
+   <script>
+    lucide.createIcons();
+   </script>
 
 </body>
 </html>

@@ -1,25 +1,50 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Buscar medicamentos | Saúde Pública</title>
+
   <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="./css/main.css">
   <link rel="stylesheet" href="css/medicamentos.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body>
 
-  <header class="topo">
-    <a class="topo__logo" href="index.html">Saúde Pública</a>
-    <nav aria-label="Menu principal">
-      <ul class="menu">
-        <li><a href="postos.html">Postos</a></li>
-        <li><a href="medicamentos.html" aria-current="page">Medicamentos</a></li>
-        <li><a href="agendar.html">Agendar consulta</a></li>
-        <li><a href="carteira.html">Carteira de vacinação</a></li>
-        <li><a href="login.html">Entrar</a></li>
-      </ul>
-    </nav>
+  <header class="header">
+    <div class="container header-content">
+
+      <a href="./index.html" class="logo">
+        <i data-lucide="heart-pulse" aria-hidden="true"></i>
+        Aravita | Saúde Fácil 
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+
+      <nav id="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+      
+      
+          <li>
+            <a href="agendar.html">Agendar consulta</a>
+          </li>
+
+          <li>
+            <a href="login.html">Carteira de vacinação</a>
+          </li>
+
+          <li>
+            <a href="./login.html" class="btn btn-primary">Entrar</a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
   </header>
 
   <main class="conteudo">
@@ -85,10 +110,20 @@
       As informações de estoque são indicativas e podem mudar até a sua chegada.
       Leve documento com foto e, se o medicamento exigir, a receita.
     </p>
+
   </main>
 
-  <footer class="rodape"></footer>
-  
+  <footer class="footer">
+    <div class="container">
+      <p>Desenvolvido pela equipe Jovem Tech — 2026</p>
+    </div>
+  </footer>
+
   <script type="module" src="js/medicamentos.js"></script>
+
+  <script>
+    lucide.createIcons();
+  </script>
+
 </body>
 </html>
