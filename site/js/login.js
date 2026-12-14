@@ -50,6 +50,7 @@ const {data , error} = await banco
 
 .from("usuario")
 .select("cpf,senha")
+/*.select("cpf,senha,nome")*/
 .eq("cpf",cpf.value)
 .eq("senha",senha.value)
 
@@ -59,6 +60,7 @@ const {data , error} = await banco
 if (data.length>0) {
 
     console.log("logou")
+    /*Auth.entrar({ cpf: data[0].cpf, nome: data[0].nome });*/
     window.location.href = "dashboard.html";   
 }
 else{
